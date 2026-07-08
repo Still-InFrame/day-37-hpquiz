@@ -1,5 +1,7 @@
 # Hogwarts Quiz
 
+**Live:** https://hpquiz.100dayaichallenge.com
+
 ![Hogwarts Quiz — test your wizarding knowledge](./public/hero.png)
 
 <sub>Above: a product-concept mockup — an aspirational marketing render, not a literal screenshot of the app.</sub>
